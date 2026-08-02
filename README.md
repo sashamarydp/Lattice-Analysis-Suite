@@ -20,7 +20,7 @@ Lattice Hub Analyser takes post-cleansed/mean-plane subtracted Gwyddion STM file
 **Option 1: For Python Users**
 Install directly via pip:
 ```bash
-pip install latticehubanalyser
+pip install latticehubanalyser```
 
 **Option 2: Standalone Executable**
 Head over to the Releases tab and download LatticeHub.exe. Double-click to run. 
