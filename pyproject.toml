@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latticehubanalyser"
+version = "0.1.0"
+description = "A tool for visualizing, cutting, and analyzing Gwyddion STM lattice files."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "scikit-image",
+    "pandas",
+    "scipy",
+    "openpyxl"
+]
+
+[project.scripts]
+lattice-hub = "latticehubanalyser.cli:main"

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+authors:
+  - family-names: "Darré-Pavlowsky"
+    given-names: "Sasha"
+title: "Lattice Hub Analyser: A unified toolkit for STM lattice analysis"
+version: 0.1.0
+date-released: 2026-08-02
+url: "https://github.com/sashamarydp/lattice_hub_analyser"
